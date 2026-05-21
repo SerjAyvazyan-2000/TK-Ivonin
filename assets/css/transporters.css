@@ -1,0 +1,163 @@
+.transporters-section {
+  padding: 32px 0 248px 0;
+  background: var(--grey-50);
+}
+.transporters-description-wrapper {
+  margin-top: 23px;
+  position: relative;
+}
+
+.transporters-media {
+  max-width: 678px;
+  width: 100%;
+  position: absolute;
+  right: 0;
+  top: 0;
+}
+.transporters-media img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+.transporters-page-calculator {
+  margin-top: -150px;
+}
+.route-about-body {
+  justify-content: space-between;
+  gap: 20px;
+}
+.route-about-info {
+  max-width: 692px;
+  width: 100%;
+}
+.route-about-info p {
+  font-weight: 500;
+  font-size: 16px;
+  line-height: 24px;
+  color: var(--black-graphite);
+}
+.route-about-info p:not(:last-child) {
+  margin: 0 0 15px 0;
+}
+.route-about-picture {
+  max-width: 788px;
+  width: 100%;
+  height: 416px;
+}
+.route-about-picture img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  border-radius: 40px;
+}
+.route-about-picture picture {
+  display: flex;
+  width: 100%;
+}
+.t-page-calculate-link {
+  max-width: max-content;
+  margin: 40px auto 0;
+  display: block;
+}
+.submit-request-modal .request-call-titles p {
+  text-align: start;
+}
+.submit-request-modal .request-call-tools {
+  margin-top: 24px;
+}
+.submit-request-inputs {
+  gap: 12px;
+}
+.transporters-description-titles {
+  padding: 64px 0 0;
+}
+
+@media (max-width: 1400px) {
+}
+
+@media (max-width: 1200px) {
+}
+
+@media (max-width: 992px) {
+  .transporters-media {
+    display: none;
+  }
+
+  .transporters-description-wrapper {
+    margin-top: 20px;
+  }
+  .route-about-body {
+    gap: 40px;
+    flex-direction: column-reverse;
+    align-items: start;
+  }
+  .route-about-picture {
+    max-width: 100%;
+    height: 360px;
+  }
+  .route-about-info {
+    max-width: 100%;
+  }
+  .transporters-page-calculator {
+    margin-top: -180px;
+  }
+  .t-calculator-column {
+    flex: 1 1 80%;
+  }
+  .transporters-description-titles {
+  padding: 0;
+}
+}
+
+@media (max-width: 769px) {
+}
+@media (max-width: 576px) {
+  .page-first-section {
+    margin-top: 48px;
+  }
+
+  .transport-calculator-body {
+    padding: 16px 4px 4px 4px;
+    border-radius: 24px;
+  }
+
+  .transporters-about-page .about-media img {
+    object-position: unset;
+  }
+  .transporters-about-page .about-description span {
+    margin-top: 0;
+  }
+  .route-about-picture {
+    height: 164px;
+  }
+  .route-about-picture img {
+    border-radius: 24px;
+  }
+  .route-about-body {
+    gap: 20px;
+  }
+  .route-about-info p {
+    font-size: 14px;
+    line-height: 22px;
+  }
+  .submit-request .request-call-tools {
+    margin-top: 20px;
+  }
+  .request-call-body .icon-close {
+    top: 12px;
+    right: 12px;
+  }
+  .transporters-first-text::after{
+        background: linear-gradient(
+      180deg,
+      rgba(248, 248, 248, 0) 0%,
+      #f8f8f8 100%
+    );
+  }
+  .transporters-section {
+    padding: 22px 0 186px 0;
+}
+    .transporters-page-calculator {
+        margin-top: -160px;
+    }
+}

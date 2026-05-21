@@ -1,0 +1,9 @@
+.faq-page {
+  margin-top: 66px;
+}
+
+@media (max-width: 576px) {
+  .faq-page {
+    margin-top: 22px;
+  }
+}

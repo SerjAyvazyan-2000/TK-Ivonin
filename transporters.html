@@ -1,0 +1,2259 @@
+<!doctype html>
+<html lang="en" data-theme="dark">
+  <head>
+    <meta charset="UTF-8" />
+
+    <meta
+      name="viewport"
+      content="width=device-width, user-scalable=no, initial-scale=1.0, maximum-scale=1.0, minimum-scale=1.0"
+    />
+    <meta http-equiv="X-UA-Compatible" content="ie=edge" />
+    <title>ТК-Ивонин</title>
+
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css"
+    />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/flatpickr/dist/flatpickr.min.css"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/flatpickr/dist/themes/material_blue.css"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="wrapper">
+      <header>
+        <div class="header-top G-align-center">
+          <div class="container">
+            <div class="header-body G-align-center">
+              <div class="header-tablet-box">
+                <div class="burger"></div>
+                <a href="index.html">
+                  <img src="assets/images/logoTablet.svg" alt="logo" />
+                </a>
+                <button
+                  data-modal="request-call-modal"
+                  class="request-call-mobile js-modal-open"
+                >
+                  <i class="icon icon-phone2"></i>
+                </button>
+              </div>
+
+              <div class="header-info G-align-center">
+                <div
+                  class="your-city-wrapper js-modal-open js-city-select-open G-align-center"
+                  data-modal="select-city-modal"
+                >
+                  <div class="your-city-icon G-center">
+                    <i class="icon icon-location"></i>
+                  </div>
+                  <div class="your-city-titles">
+                    <p class="your-city-title">Ваш город</p>
+
+                    <div class="your-city-tolls G-align-center">
+                      <p>Москва</p>
+                      <i class="icon icon-arrow-down"></i>
+                    </div>
+                  </div>
+                </div>
+                <div class="free-address-email">
+                  <span>Бесплатно по РФ</span>
+                  <a href="mailto:info@tk-ivlogistic.ru"
+                    >info@tk-ivlogistic.ru</a
+                  >
+                </div>
+
+                <div class="opening-hours">
+                  <span>Режим работы</span>
+                  <p>Ежедневно с 06:00 до 22:00</p>
+                </div>
+              </div>
+
+              <div class="header-actions G-align-center">
+                <div class="free-address-phone">
+                  <span>Бесплатно по РФ</span>
+                  <a href="tel:+88001234557">8 800 123-45-57</a>
+                </div>
+
+                <button
+                  data-modal="request-call-modal"
+                  class="request-call js-modal-open"
+                >
+                  Заказать звонок
+                </button>
+
+                <div class="header-social G-align-center">
+                  <a href="#">
+                    <i class="icon icon-telegram"></i>
+                  </a>
+                  <a href="#">
+                    <i class="icon icon-max"></i>
+                  </a>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="header-bottom">
+          <div class="container">
+            <div class="header-body G-align-center">
+              <div class="header-logo-wrapper G-align-center">
+                <a href="index.html" class="header-logo G-flex">
+                  <img src="assets/images/logo.svg" alt="logo" />
+                </a>
+                <p>Перевозка автомобилей автовозами</p>
+              </div>
+              <nav class="header-menu">
+                <ul class="header-menu-list G-align-center">
+                  <li class="header-menu-item sub-menu-parent">
+                    <a class="header-menu-link" href="#">
+                      <span>Направления</span>
+                      <i class="icon icon-arrow-down"></i>
+                    </a>
+                    <ul class="sub-menu-list G-flex-column">
+                      <li>
+                        <a href="transporters.html">Автовозы по России</a>
+                      </li>
+                      <li>
+                        <a href="#">Автовозы в Беларусь</a>
+                      </li>
+                      <li>
+                        <a href="#">Автовозы в Казахстан</a>
+                      </li>
+                      <li>
+                        <a href="#">Автовозы в Киргизию</a>
+                      </li>
+                    </ul>
+                  </li>
+
+                  <li class="header-menu-item sub-menu-parent">
+                    <a class="header-menu-link" href="#">
+                      <span>Услуги</span>
+                      <i class="icon icon-arrow-down"></i>
+                    </a>
+                    <ul class="sub-menu-list G-flex-column">
+                      <li>
+                        <a href="transporters.html">Автовозы по России</a>
+                      </li>
+                      <li>
+                        <a href="#">Автовозы в Беларусь</a>
+                      </li>
+                      <li>
+                        <a href="#">Автовозы в Казахстан</a>
+                      </li>
+                      <li>
+                        <a href="#">Автовозы в Киргизию</a>
+                      </li>
+                    </ul>
+                  </li>
+
+                  <li class="header-menu-item">
+                    <a class="header-menu-link" href="#">
+                      <span>Тарифы</span>
+                    </a>
+                  </li>
+
+                  <li class="header-menu-item">
+                    <a class="header-menu-link" href="#">
+                      <span>Услуги</span>
+                    </a>
+                  </li>
+
+                  <li class="header-menu-item">
+                    <a class="header-menu-link" href="faq.html">
+                      <span>Частые вопросы</span>
+                    </a>
+                  </li>
+
+                  <li class="header-menu-item sub-menu-parent">
+                    <a class="header-menu-link" href="#">
+                      <span>О компании</span>
+                      <i class="icon icon-arrow-down"></i>
+                    </a>
+                    <ul class="sub-menu-list G-flex-column">
+                      <li>
+                        <a href="routes.html">Маршруты</a>
+                      </li>
+                   
+                    </ul>
+                  </li>
+
+                  <li class="header-menu-item">
+                    <a class="header-menu-link" href="contacts.html">
+                      <span>Контакты</span>
+                    </a>
+                  </li>
+                </ul>
+              </nav>
+            </div>
+          </div>
+        </div>
+
+        <div class="header-mobile-menu">
+          <div class="mobile-menu-level mobile-menu-main active">
+            <nav class="header-mobile-nav">
+              <ul>
+                <li>
+                  <button
+                    class="mobile-submenu-open"
+                    type="button"
+                    data-submenu="directions"
+                  >
+                    <span>Направления</span>
+                    <i class="icon icon-arrowRight"></i>
+                  </button>
+                </li>
+
+                <li>
+                  <button
+                    class="mobile-submenu-open"
+                    type="button"
+                    data-submenu="services"
+                  >
+                    <span>Услуги</span>
+                    <i class="icon icon-arrowRight"></i>
+                  </button>
+                </li>
+
+                <li>
+                  <a href="#tariffs">
+                    <span>Тарифы</span>
+                  </a>
+                </li>
+
+                <li>
+                  <a href="faq.html">
+                    <span>Частые вопросы</span>
+                  </a>
+                </li>
+
+                <li>
+                  <button
+                    class="mobile-submenu-open"
+                    type="button"
+                    data-submenu="about"
+                  >
+                    <span>О компании</span>
+                    <i class="icon icon-arrowRight"></i>
+                  </button>
+                </li>
+
+                <li>
+                  <a href="contacts.html">
+                    <span>Контакты</span>
+                  </a>
+                </li>
+              </ul>
+            </nav>
+
+            <div class="header-mobile-actions G-flex-column">
+              <div
+                data-modal="select-city-modal"
+                class="header-mobile-location js-modal-open js-city-select-open G-align-center"
+              >
+                <div class="m-location-icon G-center">
+                  <i class="icon icon-location"></i>
+                </div>
+
+                <div class="mobile-location-info">
+                  <span>Ваш город</span>
+                  <p>Москва</p>
+                </div>
+
+                <i class="icon icon-arrowRight"></i>
+              </div>
+
+              <a
+                href="mailto:info@tk-ivlogistic.ru"
+                class="header-mobile-email G-align-center"
+              >
+                <div class="h-mobile-email-icon G-center">
+                  <i class="icon icon-mail"></i>
+                </div>
+
+                <div class="h-mobile-email-info">
+                  <span>Бесплатно по РФ</span>
+                  <p>info@tk-ivlogistic.ru</p>
+                </div>
+              </a>
+
+              <div class="opening-hours-mobile G-align-center">
+                <div class="o-hours-mobile-icon G-center">
+                  <i class="icon icon-clock"></i>
+                </div>
+
+                <div class="o-hours-mobile-info">
+                  <span>Режим работы</span>
+                  <p>Ежедневно с 06:00 до 22:00</p>
+                </div>
+              </div>
+            </div>
+
+            <div class="header-mobile-contacts">
+              <div class="header-mobile-secials G-align-center">
+                <a href="#">
+                  <div class="h-mobile-secial-icon G-center">
+                    <i class="icon icon-telegram"></i>
+                  </div>
+                  <p>Telegram</p>
+                </a>
+
+                <a href="#">
+                  <div class="h-mobile-secial-icon G-center">
+                    <i class="icon icon-max"></i>
+                  </div>
+                  <p>MAX</p>
+                </a>
+              </div>
+
+              <a
+                href="tel:88001234557"
+                class="header-mobile-phone G-align-center"
+              >
+                <div class="h-mobile-phone-icon G-center">
+                  <i class="icon icon-phone"></i>
+                </div>
+
+                <div class="h-mobile-phone-info">
+                  <span>Бесплатно по РФ</span>
+                  <p>8 800 123-45-57</p>
+                </div>
+              </a>
+              <button
+                data-modal="request-call-modal"
+                class="btn-orange js-modal-open"
+              >
+                Заказать звонок
+              </button>
+            </div>
+          </div>
+
+          <div
+            class="mobile-menu-level mobile-submenu"
+            data-submenu-content="directions"
+          >
+            <button class="mobile-submenu-back" type="button">
+              <i class="icon icon-arrow-right"></i>
+              <span>Вернуться назад</span>
+            </button>
+
+            <ul class="mobile-submenu-list">
+              <li><a href="transporters.html">Автовозы по России</a></li>
+              <li><a href="#">Автовозы в Беларусь</a></li>
+              <li><a href="#">Автовозы в Казахстан</a></li>
+              <li><a href="#">Автовозы в Киргизию</a></li>
+            </ul>
+
+            <div class="header-mobile-actions G-flex-column">
+              <div class="header-mobile-location G-align-center">
+                <div class="m-location-icon G-center">
+                  <i class="icon icon-location"></i>
+                </div>
+
+                <div class="mobile-location-info">
+                  <span>Ваш город</span>
+                  <p>Москва</p>
+                </div>
+
+                <i class="icon icon-arrowRight"></i>
+              </div>
+
+              <div class="header-mobile-email G-align-center">
+                <div class="h-mobile-email-icon G-center">
+                  <i class="icon icon-mail"></i>
+                </div>
+
+                <div class="h-mobile-email-info">
+                  <span>Бесплатно по РФ</span>
+                  <p>info@tk-ivlogistic.ru</p>
+                </div>
+              </div>
+
+              <div class="opening-hours-mobile G-align-center">
+                <div class="o-hours-mobile-icon G-center">
+                  <i class="icon icon-clock"></i>
+                </div>
+
+                <div class="o-hours-mobile-info">
+                  <span>Режим работы</span>
+                  <p>Ежедневно с 06:00 до 22:00</p>
+                </div>
+              </div>
+            </div>
+
+            <div class="header-mobile-contacts">
+              <div class="header-mobile-secials G-align-center">
+                <a href="#">
+                  <div class="h-mobile-secial-icon G-center">
+                    <i class="icon icon-telegram"></i>
+                  </div>
+                  <p>Telegram</p>
+                </a>
+
+                <a href="#">
+                  <div class="h-mobile-secial-icon G-center">
+                    <i class="icon icon-max"></i>
+                  </div>
+                  <p>MAX</p>
+                </a>
+              </div>
+
+              <a
+                href="tel:88001234557"
+                class="header-mobile-phone G-align-center"
+              >
+                <div class="h-mobile-phone-icon G-center">
+                  <i class="icon icon-phone"></i>
+                </div>
+
+                <div class="h-mobile-phone-info">
+                  <span>Бесплатно по РФ</span>
+                  <p>8 800 123-45-57</p>
+                </div>
+              </a>
+              <button class="btn-orange">Заказать звонок</button>
+            </div>
+          </div>
+
+          <div
+            class="mobile-menu-level mobile-submenu"
+            data-submenu-content="services"
+          >
+            <button class="mobile-submenu-back" type="button">
+              <i class="icon icon-arrowRight"></i>
+              <span>Вернуться назад</span>
+            </button>
+
+            <ul class="mobile-submenu-list">
+              <li><a href="#">Перевозка легковых авто</a></li>
+              <li><a href="#">Перевозка внедорожников</a></li>
+              <li><a href="#">Перевозка мотоциклов</a></li>
+              <li><a href="#">Перевозка спецтехники</a></li>
+            </ul>
+
+            <div class="header-mobile-actions G-flex-column">
+              <div class="header-mobile-location G-align-center">
+                <div class="m-location-icon G-center">
+                  <i class="icon icon-location"></i>
+                </div>
+
+                <div class="mobile-location-info">
+                  <span>Ваш город</span>
+                  <p>Москва</p>
+                </div>
+
+                <i class="icon icon-arrowRight"></i>
+              </div>
+
+              <div class="header-mobile-email G-align-center">
+                <div class="h-mobile-email-icon G-center">
+                  <i class="icon icon-mail"></i>
+                </div>
+
+                <div class="h-mobile-email-info">
+                  <span>Бесплатно по РФ</span>
+                  <p>info@tk-ivlogistic.ru</p>
+                </div>
+              </div>
+
+              <div class="opening-hours-mobile G-align-center">
+                <div class="o-hours-mobile-icon G-center">
+                  <i class="icon icon-clock"></i>
+                </div>
+
+                <div class="o-hours-mobile-info">
+                  <span>Режим работы</span>
+                  <p>Ежедневно с 06:00 до 22:00</p>
+                </div>
+              </div>
+            </div>
+
+            <div class="header-mobile-contacts">
+              <div class="header-mobile-secials G-align-center">
+                <a href="#">
+                  <div class="h-mobile-secial-icon G-center">
+                    <i class="icon icon-telegram"></i>
+                  </div>
+                  <p>Telegram</p>
+                </a>
+
+                <a href="#">
+                  <div class="h-mobile-secial-icon G-center">
+                    <i class="icon icon-max"></i>
+                  </div>
+                  <p>MAX</p>
+                </a>
+              </div>
+
+              <a
+                href="tel:88001234557"
+                class="header-mobile-phone G-align-center"
+              >
+                <div class="h-mobile-phone-icon G-center">
+                  <i class="icon icon-phone"></i>
+                </div>
+
+                <div class="h-mobile-phone-info">
+                  <span>Бесплатно по РФ</span>
+                  <p>8 800 123-45-57</p>
+                </div>
+              </a>
+              <button class="btn-orange">Заказать звонок</button>
+            </div>
+          </div>
+
+          <div
+            class="mobile-menu-level mobile-submenu"
+            data-submenu-content="about"
+          >
+            <button class="mobile-submenu-back" type="button">
+              <i class="icon icon-arrowRight"></i>
+              <span>Вернуться назад</span>
+            </button>
+
+            <ul class="mobile-submenu-list">
+              <li><a href="routes.html">Маршруты</a></li>
+      
+            </ul>
+
+            <div class="header-mobile-actions G-flex-column">
+              <div class="header-mobile-location G-align-center">
+                <div class="m-location-icon G-center">
+                  <i class="icon icon-location"></i>
+                </div>
+
+                <div class="mobile-location-info">
+                  <span>Ваш город</span>
+                  <p>Москва</p>
+                </div>
+
+                <i class="icon icon-arrowRight"></i>
+              </div>
+
+              <div class="header-mobile-email G-align-center">
+                <div class="h-mobile-email-icon G-center">
+                  <i class="icon icon-mail"></i>
+                </div>
+
+                <div class="h-mobile-email-info">
+                  <span>Бесплатно по РФ</span>
+                  <p>info@tk-ivlogistic.ru</p>
+                </div>
+              </div>
+
+              <div class="opening-hours-mobile G-align-center">
+                <div class="o-hours-mobile-icon G-center">
+                  <i class="icon icon-clock"></i>
+                </div>
+
+                <div class="o-hours-mobile-info">
+                  <span>Режим работы</span>
+                  <p>Ежедневно с 06:00 до 22:00</p>
+                </div>
+              </div>
+            </div>
+
+            <div class="header-mobile-contacts">
+              <div class="header-mobile-secials G-align-center">
+                <a href="#">
+                  <div class="h-mobile-secial-icon G-center">
+                    <i class="icon icon-telegram"></i>
+                  </div>
+                  <p>Telegram</p>
+                </a>
+
+                <a href="#">
+                  <div class="h-mobile-secial-icon G-center">
+                    <i class="icon icon-max"></i>
+                  </div>
+                  <p>MAX</p>
+                </a>
+              </div>
+
+              <a
+                href="tel:88001234557"
+                class="header-mobile-phone G-align-center"
+              >
+                <div class="h-mobile-phone-icon G-center">
+                  <i class="icon icon-phone"></i>
+                </div>
+
+                <div class="h-mobile-phone-info">
+                  <span>Бесплатно по РФ</span>
+                  <p>8 800 123-45-57</p>
+                </div>
+              </a>
+              <button class="btn-orange">Заказать звонок</button>
+            </div>
+          </div>
+        </div>
+      </header>
+
+      <main>
+        <section class="transporters-section page-first-section">
+          <div class="container">
+            <div class="transporters-body">
+              <div class="bread-crumbs-wrapper fade-bottom">
+                <ul class="bread-crumbs-list G-align-center">
+                  <li>
+                    <a href="index.html">Главная</a>
+                  </li>
+                  <li class="separator-icon">
+                    <i class="icon icon-arrowRight"></i>
+                  </li>
+
+                  <li>
+                    <a class="active" href="transporters.html"
+                      >Автовозы по России</a
+                    >
+                  </li>
+                </ul>
+              </div>
+
+              <div class="transporters-description-wrapper ">
+                <div class="transporters-description-titles page-first-titles fade-left">
+                  <p>Автовозы по России</p>
+
+                  <ul class="transporters-first-text page-first-text">
+                    <li>
+                      Мы предлагаем профессиональные услуги по перевозке
+                      автомобилей по всей территории России с использованием
+                      специализированных автовозов — надёжных транспортных
+                      средств, оборудованных для безопасной транспортировки
+                      нескольких машин одновременно. В нашем автопарке
+                      представлены как открытые автовозы, идеально подходящие
+                      для стандартных перевозок по качественным дорогам, так и
+                      закрытые автотранспортеры, обеспечивающие максимальную
+                      защиту автомобиля от пыли, осадков и механических
+                      повреждений.
+                    </li>
+                    <li>
+                      Гарантируем полную безопасность груза: каждый автомобиль
+                      надёжно фиксируется на платформе с помощью специальных
+                      креплений, а весь транспорт страхуется на полную стоимость
+                      — это обеспечивает компенсацию в случае непредвиденных
+                      ситуаций.
+                    </li>
+                  </ul>
+
+                  <button class="page-first-read-full">
+                    Читать полностью
+                  </button>
+                </div>
+
+                <div class="transporters-media G-flex fade-right">
+                  <img src="assets/images/transportersMedia.webp" alt="" />
+                </div>
+              </div>
+
+            </div>
+          </div>
+        </section>
+
+        <section
+          class="transport-calculator-section transporters-page-calculator fade-bottom"
+        >
+          <div class="container">
+            <div class="transport-calculator-body">
+              <h1 class="t-calculator-title">Рассчитать перевозку</h1>
+
+              <div class="t-calculator-columns G-flex">
+                <div class="t-calculator-column">
+                  <p class="t-calculator-column-title">Ваш автомобиль</p>
+                  <div class="form-selects G-align-center">
+                    <div class="c-select-wrapper select-big-desktop">
+                      <div class="c-select-header G-align-center">
+                        <p>Тип автомобиля *</p>
+                        <i class="icon icon-arrow-down"></i>
+                      </div>
+                      <ul class="c-select-sub">
+                        <li>Седан</li>
+                        <li>Хэтчбек</li>
+                        <li>Универсал</li>
+                        <li>Кроссовер</li>
+                        <li>Внедорожник</li>
+                        <li>Минивэн</li>
+                        <li>Купе</li>
+                        <li>Пикап</li>
+                      </ul>
+                    </div>
+
+                    <div class="c-select-wrapper">
+                      <div class="c-select-header G-align-center">
+                        <p>Марка *</p>
+                        <i class="icon icon-arrow-down"></i>
+                      </div>
+                      <ul class="c-select-sub">
+                        <li>Toyota</li>
+                        <li>Mercedes-Benz</li>
+                        <li>BMW</li>
+                        <li>Audi</li>
+                        <li>Volkswagen</li>
+                        <li>Hyundai</li>
+                        <li>Kia</li>
+                        <li>Nissan</li>
+                        <li>Lexus</li>
+                        <li>Honda</li>
+                        <li>Ford</li>
+                        <li>Chevrolet</li>
+                        <li>Mazda</li>
+                        <li>Skoda</li>
+                        <li>Renault</li>
+                      </ul>
+                    </div>
+
+                    <div class="c-select-wrapper">
+                      <div class="c-select-header G-align-center">
+                        <p>Модель *</p>
+                        <i class="icon icon-arrow-down"></i>
+                      </div>
+                      <ul class="c-select-sub">
+                        <li>Camry</li>
+                        <li>Corolla</li>
+                        <li>RAV4</li>
+                        <li>Land Cruiser</li>
+                        <li>E-Class</li>
+                        <li>C-Class</li>
+                        <li>GLC</li>
+                        <li>BMW 3 Series</li>
+                        <li>BMW 5 Series</li>
+                        <li>BMW X5</li>
+                        <li>Audi A4</li>
+                        <li>Audi A6</li>
+                        <li>Audi Q7</li>
+                        <li>Volkswagen Golf</li>
+                        <li>Volkswagen Passat</li>
+                        <li>Hyundai Elantra</li>
+                        <li>Hyundai Tucson</li>
+                        <li>Kia Sportage</li>
+                        <li>Kia Rio</li>
+                        <li>Nissan Qashqai</li>
+                        <li>Lexus RX</li>
+                        <li>Honda Civic</li>
+                        <li>Ford Focus</li>
+                        <li>Mazda CX-5</li>
+                      </ul>
+                    </div>
+                  </div>
+
+                  <div class="car-running G-align-center">
+                    <div class="car-running-switch"></div>
+                    <p>Автомобиль на ходу</p>
+                  </div>
+                </div>
+
+                <div class="t-calculator-column">
+                  <p class="t-calculator-column-title">Направление перевозки</p>
+
+                  <div class="form-selects G-flex-column">
+                    <div class="c-select-wrapper">
+                      <div class="c-select-header G-align-center">
+                        <p>Откуда *</p>
+                        <i class="icon icon-arrow-down"></i>
+                      </div>
+
+                      <ul class="c-select-sub">
+                        <li>Москва</li>
+                        <li>Санкт-Петербург</li>
+                        <li>Казань</li>
+                        <li>Нижний Новгород</li>
+                        <li>Екатеринбург</li>
+                        <li>Новосибирск</li>
+                        <li>Краснодар</li>
+                        <li>Ростов-на-Дону</li>
+                        <li>Сочи</li>
+                        <li>Воронеж</li>
+                        <li>Самара</li>
+                        <li>Уфа</li>
+                        <li>Пермь</li>
+                        <li>Челябинск</li>
+                        <li>Тюмень</li>
+                      </ul>
+                    </div>
+
+                    <div class="c-select-wrapper">
+                      <div class="c-select-header G-align-center">
+                        <p>Куда *</p>
+                        <i class="icon icon-arrow-down"></i>
+                      </div>
+
+                      <ul class="c-select-sub">
+                        <li>Москва</li>
+                        <li>Санкт-Петербург</li>
+                        <li>Казань</li>
+                        <li>Нижний Новгород</li>
+                        <li>Екатеринбург</li>
+                        <li>Новосибирск</li>
+                        <li>Краснодар</li>
+                        <li>Ростов-на-Дону</li>
+                        <li>Сочи</li>
+                        <li>Воронеж</li>
+                        <li>Самара</li>
+                        <li>Уфа</li>
+                        <li>Пермь</li>
+                        <li>Челябинск</li>
+                        <li>Тюмень</li>
+                      </ul>
+                    </div>
+
+                    <div class="c-date-wrapper">
+                      <div class="c-date-header G-align-center">
+                        <p>Дата транспортировки</p>
+                        <i class="icon icon-calendar"></i>
+                      </div>
+                      <input
+                        class="c-date-input"
+                        type="text"
+                        name="transport_date"
+                      />
+                    </div>
+                  </div>
+                </div>
+
+                <div class="t-calculator-column">
+                  <p class="t-calculator-column-title">Как с вами связаться</p>
+
+                  <div class="c-input-wrapper">
+                    <label class="input-label">
+                      <input
+                        autocomplete="off"
+                        name="phone"
+                        required
+                        type="text"
+                        placeholder="Телефон *"
+                      />
+                    </label>
+
+                    <button
+                      data-modal="submit-request-modal"
+                      class="btn-orange js-modal-open"
+                    >
+                      Оставить заявку
+                    </button>
+                  </div>
+
+                  <div class="c-checkbox-wrapper G-align-center">
+                    <div class="c-checkbox"></div>
+                    <p>
+                      Соглашаюсь на обработку моих персональных данных в
+                      соответствии с
+                      <a href="#">Политикой конфиденциальности</a>
+                    </p>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <section class="transporters-about-page about-section section">
+          <div class="container">
+            <div class="about-body">
+              <div class="about-media fade-left G-flex">
+                <picture>
+                  <source
+                    srcset="assets/images/aboutMediaBg2Mobile.webp"
+                    media="(max-width: 575px)"
+                  />
+
+                  <img src="assets/images/aboutMediaBg2.webp" alt="img" />
+                </picture>
+              </div>
+
+              <div class="about-description fade-right">
+                <span>
+                  Компания специализируется на перевозке автомобилей с помощью
+                  автовозов — специализированного транспорта, позволяющего
+                  безопасно транспортировать сразу несколько машин на дальние
+                  расстояния. Профессиональные водители с многолетним опытом
+                  обеспечивают аккуратную погрузку, надёжную фиксацию и бережную
+                  доставку транспортных средств в пункт назначения, а
+                  продуманная логистика помогает оптимизировать маршруты и
+                  соблюдать согласованные сроки. Клиенты могут рассчитывать на
+                  полный комплекс услуг: от оформления документов и страхования
+                  груза до отслеживания перемещения автовоза в режиме реального
+                  времени — всё для того, чтобы сделать процесс перевозки
+                  максимально прозрачным, удобным и безопасным.
+                </span>
+
+                <div class="about-media-bg G-flex">
+                  <img src="assets/images/aboutMediaBg.webp" alt="img" />
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <section class="our-guarantees-section section">
+          <div class="container">
+            <div class="our-guarantees-body">
+              <h5 class="section-title fade-bottom">Наши гарантии</h5>
+
+              <div class="our-guarantees-box G-align-end block-cnt">
+                <div class="our-guarantees-columns fade-left G-flex-column">
+                  <div class="our-guarantees-items G-align-end">
+                    <div class="our-guarantee-item animate-item">
+                      <p>Ответственность перевозчика</p>
+                      <span>
+                        Мы застраховали нашу ответственность как перевозчика
+                        в надежной страховой компании АО СК «Пари» — полис
+                        работает на всей территории Российской Федерации и стран
+                        СНГ
+                      </span>
+                    </div>
+
+                    <div class="our-guarantee-item animate-item">
+                      <p>Страхование</p>
+                      <span>
+                        Для вашего спокойствия предусмотрена возможность
+                        дополнительно застраховать сам автомобиль 0,1-0,3 % от
+                        его коммерческой стоимости
+                      </span>
+
+                      <div class="our-guarantees-check--one G-flex">
+                        <img src="assets/images/check2.svg" alt="" />
+                      </div>
+                      <div class="our-guarantees-check--two G-flex">
+                        <img src="assets/images/check2.svg" alt="" />
+                      </div>
+                    </div>
+
+                    <div class="our-guarantee-item animate-item">
+                      <p>Договор и акт приема-передачи</p>
+                      <span>
+                        Оформляем официальный договор на перевозку груза и акт
+                        приема-передачи фиксируя текущее состояние автомобиля
+                      </span>
+                    </div>
+                  </div>
+
+                  <div class="our-guarantees-items G-align-start">
+                    <div class="our-guarantee-item animate-item">
+                      <p>Контроль иотслеживание транспорта</p>
+                      <span>
+                        Персональный менеджер оперативно проинформирует клиента
+                        о ходе перевозки на всех этапах
+                      </span>
+                    </div>
+
+                    <div class="our-guarantee-item animate-item">
+                      <p>Охраняемые стоянки</p>
+                      <span>
+                        Гарантируем ответственное хранение авто на охраняемых
+                        стоянках находящихся под круглосуточным наблюдением
+                      </span>
+                    </div>
+
+                    <div class="our-guarantee-item animate-item">
+                      <p>Пакет документов</p>
+                      <span>
+                        Предоставляем полный пакет закрывающих документов по
+                        оказанным услугам, работаем по ЭДО
+                      </span>
+                    </div>
+                  </div>
+
+                  <div class="our-guarantees-line--right G-flex">
+                    <img src="assets/images/guaranteesLine1.svg" alt="" />
+                  </div>
+                </div>
+
+                <div class="our-guarantees-line--left G-flex">
+                  <img src="assets/images/guaranteesLine2.svg" alt="" />
+                </div>
+
+                <div class="documents-required-box fade-right">
+                  <h5>Документы необходимые при перевозке авто</h5>
+                  <div class="documents-items G-flex-column">
+                    <div class="documents-item">
+                      <div class="documents-status">Физ.лицо</div>
+                      <ul>
+                        <li>
+                          <i class="icon icon-checkbox"></i>
+                          <span
+                            >Паспортные данные отправителя и получателя</span
+                          >
+                        </li>
+
+                        <li>
+                          <i class="icon icon-checkbox"></i>
+                          <span>Свидетельство о регистрации или копия ПТС</span>
+                        </li>
+
+                        <li>
+                          <i class="icon icon-checkbox"></i>
+                          <span>Комплект ключей</span>
+                        </li>
+                      </ul>
+                    </div>
+
+                    <div class="documents-item">
+                      <div class="documents-status">Юр. лицо</div>
+                      <ul>
+                        <li>
+                          <i class="icon icon-checkbox"></i>
+                          <span>Реквизиты юридического лица</span>
+                        </li>
+
+                        <li>
+                          <i class="icon icon-checkbox"></i>
+                          <span>Доверенность на отправителя</span>
+                        </li>
+
+                        <li>
+                          <i class="icon icon-checkbox"></i>
+                          <span>Ключи от автомобиля</span>
+                        </li>
+                      </ul>
+                    </div>
+                  </div>
+                  <div class="documents-required-bg G-flex">
+                    <img src="assets/images/documentsBg.webp" alt="img" />
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <section class="route-about-section section">
+          <div class="container">
+            <div class="route-about-body G-align-center">
+              <div class="route-about-info fade-left">
+                <p>
+                  Мы предлагаем профессиональные услуги по перевозке автомобилей
+                  по всей территории России с использованием специализированных
+                  автовозов — надёжных транспортных средств, оборудованных для
+                  безопасной транспортировки нескольких машин одновременно. В
+                  нашем автопарке представлены как открытые автовозы, идеально
+                  подходящие для стандартных перевозок по качественным дорогам,
+                  так и закрытые автотранспортеры, обеспечивающие максимальную
+                  защиту автомобиля от пыли, осадков и механических повреждений.
+                </p>
+                <p>
+                  Гарантируем полную безопасность груза: каждый автомобиль
+                  надёжно фиксируется на платформе с помощью специальных
+                  креплений, а весь транспорт страхуется на полную стоимость —
+                  это обеспечивает компенсацию в случае непредвиденных ситуаций.
+                </p>
+              </div>
+
+              <div class="route-about-picture G-flex fade-right">
+                <picture>
+                  <source
+                    srcset="assets/images/aboutMediaBg2Mobile.webp"
+                    media="(max-width: 575px)"
+                  />
+
+                  <img src="assets/images/routeAbout.webp" alt="img" />
+                </picture>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <section class="our-works-section section">
+          <div class="our-works-body">
+            <h6 class="section-title fade-bottom">Наши работы</h6>
+
+            <div class="our-works-slider-wrapper fade-bottom block-cnt">
+              <div class="swiper our-works-slider">
+                <div class="swiper-wrapper">
+                  <div class="swiper-slide">
+                    <div class="our-work-card">
+                      <div class="our-work-image">
+                        <img src="assets/images/work1.webp" alt="img" />
+                      </div>
+                      <div class="our-work-content">
+                        <h6>Перевозка авто на открытой платформе автовоза</h6>
+                        <p>
+                          Одновременно перевезли 8 автомобилей из Владивостока в
+                          Москву, используя открытую платформу автовоза. Защита
+                          внешней упаковкой позволила избежать повреждений на
+                          время перевозки.
+                        </p>
+                      </div>
+                    </div>
+                  </div>
+
+                  <div class="swiper-slide">
+                    <div class="our-work-card">
+                      <div class="our-work-image">
+                        <img src="assets/images/work2.webp" alt="img" />
+                      </div>
+                      <div class="our-work-content">
+                        <h6>Перевозка авто на открытой платформе автовоза</h6>
+                        <p>
+                          Одновременно перевезли 8 автомобилей из Владивостока в
+                          Москву, используя открытую платформу автовоза. Защита
+                          внешней упаковкой позволила избежать повреждений на
+                          время перевозки.
+                        </p>
+                      </div>
+                    </div>
+                  </div>
+
+                  <div class="swiper-slide">
+                    <div class="our-work-card">
+                      <div class="our-work-image">
+                        <img src="assets/images/work3.webp" alt="img" />
+                      </div>
+                      <div class="our-work-content">
+                        <h6>Перевозка авто на открытой платформе автовоза</h6>
+                        <p>
+                          Одновременно перевезли 8 автомобилей из Владивостока в
+                          Москву, используя открытую платформу автовоза. Защита
+                          внешней упаковкой позволила избежать повреждений на
+                          время перевозки.
+                        </p>
+                      </div>
+                    </div>
+                  </div>
+
+                  <div class="swiper-slide">
+                    <div class="our-work-card">
+                      <div class="our-work-image">
+                        <img src="assets/images/work1.webp" alt="img" />
+                      </div>
+                      <div class="our-work-content">
+                        <h6>Перевозка авто на открытой платформе автовоза</h6>
+                        <p>
+                          Одновременно перевезли 8 автомобилей из Владивостока в
+                          Москву, используя открытую платформу автовоза. Защита
+                          внешней упаковкой позволила избежать повреждений на
+                          время перевозки.
+                        </p>
+                      </div>
+                    </div>
+                  </div>
+
+                  <div class="swiper-slide">
+                    <div class="our-work-card">
+                      <div class="our-work-image">
+                        <img src="assets/images/work2.webp" alt="img" />
+                      </div>
+                      <div class="our-work-content">
+                        <h6>Перевозка авто на открытой платформе автовоза</h6>
+                        <p>
+                          Одновременно перевезли 8 автомобилей из Владивостока в
+                          Москву, используя открытую платформу автовоза. Защита
+                          внешней упаковкой позволила избежать повреждений на
+                          время перевозки.
+                        </p>
+                      </div>
+                    </div>
+                  </div>
+
+                  <div class="swiper-slide">
+                    <div class="our-work-card">
+                      <div class="our-work-image">
+                        <img src="assets/images/work3.webp" alt="img" />
+                      </div>
+                      <div class="our-work-content">
+                        <h6>Перевозка авто на открытой платформе автовоза</h6>
+                        <p>
+                          Одновременно перевезли 8 автомобилей из Владивостока в
+                          Москву, используя открытую платформу автовоза. Защита
+                          внешней упаковкой позволила избежать повреждений на
+                          время перевозки.
+                        </p>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+              <button
+                class="our-works-arrow our-works-arrow-prev"
+                type="button"
+              >
+                <i class="icon icon-arrow-left"></i>
+              </button>
+
+              <button
+                class="our-works-arrow our-works-arrow-next"
+                type="button"
+              >
+                <i class="icon icon-arrow-right"></i>
+              </button>
+            </div>
+
+            <div class="our-works-swiper-tolls">
+              <div class="swiper-pagination our-works-pagination"></div>
+              <div class="our-works-left-decor G-flex">
+                <img src="assets/images/guaranteesLine2.svg" alt="" />
+              </div>
+
+              <div class="our-works-right-decor G-flex">
+                <img src="assets/images/worksDekor.svg" alt="" />
+              </div>
+            </div>
+            <a href="#" class="t-page-calculate-link btn-orange"
+              >Рассчитать стоимость доставки</a
+            >
+          </div>
+        </section>
+
+        <section class="reviews-section section">
+          <div class="container">
+            <div class="reviews-body">
+              <h6 class="section-title fade-bottom">
+                Мы перевезли автомобили тысячам довольных клиентов
+              </h6>
+              <div class="reviews-grid block-cnt">
+                <div class="review-card animate-item">
+                  <div class="review-card-header G-align-center">
+                    <div class="review-author-avatar G-flex">
+                      <img src="assets/images/avatar.webp" alt="img" />
+                    </div>
+                    <div class="review-author-description">
+                      <div class="review-author-info G-align-center">
+                        <p>Дмитрий</p>
+                        <div class="review-author-stars G-align-center">
+                          <i class="icon icon-star-filled"></i>
+                          <i class="icon icon-star-filled"></i>
+                          <i class="icon icon-star-filled"></i>
+                          <i class="icon icon-star-filled"></i>
+                          <i class="icon icon-star-filled"></i>
+                        </div>
+                      </div>
+
+                      <p class="review-author-car">Volkswagen Tiguan</p>
+                    </div>
+                  </div>
+                  <a href="#" class="review-author-city G-align-center">
+                    <p>Москва — Санкт-Петербург</p>
+                    <i class="icon icon-arrowRight"></i>
+                  </a>
+                  <p class="review-author-text">
+                    Хочу поблагодарить вашу компанию за безупречную работу!
+                    Автомобиль доставили из Москвы в Санкт-Петербург точно в
+                    срок, без малейших повреждений. Всё чётко: от оформления
+                    договора до разгрузки. Цена оказалась одной из самых
+                    выгодных на рынке. Однозначно буду обращаться снова и
+                    рекомендовать вас друзьям! Большое спасибо!
+                  </p>
+
+                  <button class="read-full">Читать полностью</button>
+                </div>
+                <div class="review-card animate-item">
+                  <div class="review-card-header G-align-center">
+                    <div class="review-author-avatar G-flex">
+                      <img src="assets/images/avatar2.webp" alt="img" />
+                    </div>
+                    <div class="review-author-description">
+                      <div class="review-author-info G-align-center">
+                        <p>Максим</p>
+                        <div class="review-author-stars G-align-center">
+                          <i class="icon icon-star-filled"></i>
+                          <i class="icon icon-star-filled"></i>
+                          <i class="icon icon-star-filled"></i>
+                          <i class="icon icon-star-filled"></i>
+                          <i class="icon icon-star-filled"></i>
+                        </div>
+                      </div>
+
+                      <p class="review-author-car">Kia Sorento</p>
+                    </div>
+                  </div>
+                  <a href="#" class="review-author-city G-align-center">
+                    <p>Казань — Сочи</p>
+                    <i class="icon icon-arrowRight"></i>
+                  </a>
+                  <p class="review-author-text">
+                    Отличная работа! Доставили авто из Казани в Сочи без
+                    задержек и повреждений. Менеджеры на связи 24/7, всё
+                    объяснили, помогли с документами. Цена адекватная, сервис на
+                    высоте. Очень доволен — спасибо! Буду обращаться снова.
+                  </p>
+                  <button class="read-full">Читать полностью</button>
+                </div>
+
+                <div class="review-card animate-item">
+                  <div class="review-card-header G-align-center">
+                    <div class="review-author-avatar G-flex">
+                      <img src="assets/images/avatar2.webp" alt="img" />
+                    </div>
+                    <div class="review-author-description">
+                      <div class="review-author-info G-align-center">
+                        <p>Владимир</p>
+                        <div class="review-author-stars G-align-center">
+                          <i class="icon icon-star-filled"></i>
+                          <i class="icon icon-star-filled"></i>
+                          <i class="icon icon-star-filled"></i>
+                          <i class="icon icon-star-filled"></i>
+                          <i class="icon icon-star-filled"></i>
+                        </div>
+                      </div>
+
+                      <p class="review-author-car">Toyota RAV4</p>
+                    </div>
+                  </div>
+                  <a href="#" class="review-author-city G-align-center">
+                    <p>Новосибирск — Тюмень</p>
+                    <i class="icon icon-arrowRight"></i>
+                  </a>
+                  <p class="review-author-text">
+                    Ситуация была нестандартная: нужно было срочно перевезти
+                    автомобиль из Новосибирска в Тюмень, а до отправки
+                    оставалось всего два дня. Думал, что найти автовоз за такой
+                    срок нереально, но ваша компания взяла заказ!
+                  </p>
+                  <button class="read-full">Читать полностью</button>
+                </div>
+
+                <div class="review-card animate-item">
+                  <div class="review-card-header G-align-center">
+                    <div class="review-author-avatar G-flex">
+                      <img src="assets/images/avatar3.webp" alt="img" />
+                    </div>
+                    <div class="review-author-description">
+                      <div class="review-author-info G-align-center">
+                        <p>Владимир</p>
+                        <div class="review-author-stars G-align-center">
+                          <i class="icon icon-star-filled"></i>
+                          <i class="icon icon-star-filled"></i>
+                          <i class="icon icon-star-filled"></i>
+                          <i class="icon icon-star-filled"></i>
+                          <i class="icon icon-star-filled"></i>
+                        </div>
+                      </div>
+
+                      <p class="review-author-car">Toyota RAV4</p>
+                    </div>
+                  </div>
+                  <a href="#" class="review-author-city G-align-center">
+                    <p>Новосибирск — Тюмень</p>
+                    <i class="icon icon-arrowRight"></i>
+                  </a>
+                  <p class="review-author-text">
+                    Ситуация была нестандартная: нужно было срочно перевезти
+                    автомобиль из Новосибирска в Тюмень, а до отправки
+                    оставалось всего два дня. Думал, что найти автовоз за такой
+                    срок нереально, но ваша компания взяла заказ!
+                  </p>
+                  <button class="read-full">Читать полностью</button>
+                </div>
+
+                <div class="review-card animate-item">
+                  <div class="review-card-header G-align-center">
+                    <div class="review-author-avatar G-flex">
+                      <img src="assets/images/avatar3.webp" alt="img" />
+                    </div>
+                    <div class="review-author-description">
+                      <div class="review-author-info G-align-center">
+                        <p>Максим</p>
+                        <div class="review-author-stars G-align-center">
+                          <i class="icon icon-star-filled"></i>
+                          <i class="icon icon-star-filled"></i>
+                          <i class="icon icon-star-filled"></i>
+                          <i class="icon icon-star-filled"></i>
+                          <i class="icon icon-star-filled"></i>
+                        </div>
+                      </div>
+
+                      <p class="review-author-car">Kia Sorento</p>
+                    </div>
+                  </div>
+                  <a href="#" class="review-author-city G-align-center">
+                    <p>Казань — Сочи</p>
+                    <i class="icon icon-arrowRight"></i>
+                  </a>
+                  <p class="review-author-text">
+                    Отличная работа! Доставили авто из Казани в Сочи без
+                    задержек и повреждений. Менеджеры на связи 24/7, всё
+                    объяснили, помогли с документами. Цена адекватная, сервис на
+                    высоте. Очень доволен — спасибо! Буду обращаться снова.
+                  </p>
+                  <button class="read-full">Читать полностью</button>
+                </div>
+
+                <div class="review-card animate-item">
+                  <div class="review-card-header G-align-center">
+                    <div class="review-author-avatar G-flex">
+                      <img src="assets/images/avatar.webp" alt="img" />
+                    </div>
+                    <div class="review-author-description">
+                      <div class="review-author-info G-align-center">
+                        <p>Дмитрий</p>
+                        <div class="review-author-stars G-align-center">
+                          <i class="icon icon-star-filled"></i>
+                          <i class="icon icon-star-filled"></i>
+                          <i class="icon icon-star-filled"></i>
+                          <i class="icon icon-star-filled"></i>
+                          <i class="icon icon-star-filled"></i>
+                        </div>
+                      </div>
+
+                      <p class="review-author-car">Volkswagen Tiguan</p>
+                    </div>
+                  </div>
+                  <a href="#" class="review-author-city G-align-center">
+                    <p>Москва — Санкт-Петербург</p>
+                    <i class="icon icon-arrowRight"></i>
+                  </a>
+                  <p class="review-author-text">
+                    Хочу поблагодарить вашу компанию за безупречную работу!
+                    Автомобиль доставили из Москвы в Санкт-Петербург точно в
+                    срок, без малейших повреждений. Всё чётко: от оформления
+                    договора до разгрузки. Цена оказалась одной из самых
+                    выгодных на рынке. Однозначно буду обращаться снова и
+                    рекомендовать вас друзьям! Большое спасибо!
+                  </p>
+
+                  <button class="read-full">Читать полностью</button>
+                </div>
+
+                <div class="review-card animate-item">
+                  <div class="review-card-header G-align-center">
+                    <div class="review-author-avatar G-flex">
+                      <img src="assets/images/avatar.webp" alt="img" />
+                    </div>
+                    <div class="review-author-description">
+                      <div class="review-author-info G-align-center">
+                        <p>Дмитрий</p>
+                        <div class="review-author-stars G-align-center">
+                          <i class="icon icon-star-filled"></i>
+                          <i class="icon icon-star-filled"></i>
+                          <i class="icon icon-star-filled"></i>
+                          <i class="icon icon-star-filled"></i>
+                          <i class="icon icon-star-filled"></i>
+                        </div>
+                      </div>
+
+                      <p class="review-author-car">Volkswagen Tiguan</p>
+                    </div>
+                  </div>
+                  <a href="#" class="review-author-city G-align-center">
+                    <p>Москва — Санкт-Петербург</p>
+                    <i class="icon icon-arrowRight"></i>
+                  </a>
+                  <p class="review-author-text">
+                    Хочу поблагодарить вашу компанию за безупречную работу!
+                    Автомобиль доставили из Москвы в Санкт-Петербург точно в
+                    срок, без малейших повреждений. Всё чётко: от оформления
+                    договора до разгрузки. Цена оказалась одной из самых
+                    выгодных на рынке. Однозначно буду обращаться снова и
+                    рекомендовать вас друзьям! Большое спасибо!
+                  </p>
+
+                  <button class="read-full">Читать полностью</button>
+                </div>
+
+                <div class="review-card animate-item">
+                  <div class="review-card-header G-align-center">
+                    <div class="review-author-avatar G-flex">
+                      <img src="assets/images/avatar2.webp" alt="img" />
+                    </div>
+                    <div class="review-author-description">
+                      <div class="review-author-info G-align-center">
+                        <p>Владимир</p>
+                        <div class="review-author-stars G-align-center">
+                          <i class="icon icon-star-filled"></i>
+                          <i class="icon icon-star-filled"></i>
+                          <i class="icon icon-star-filled"></i>
+                          <i class="icon icon-star-filled"></i>
+                          <i class="icon icon-star-filled"></i>
+                        </div>
+                      </div>
+
+                      <p class="review-author-car">Toyota RAV4</p>
+                    </div>
+                  </div>
+                  <a href="#" class="review-author-city G-align-center">
+                    <p>Новосибирск — Тюмень</p>
+                    <i class="icon icon-arrowRight"></i>
+                  </a>
+                  <p class="review-author-text">
+                    Ситуация была нестандартная: нужно было срочно перевезти
+                    автомобиль из Новосибирска в Тюмень, а до отправки
+                    оставалось всего два дня. Думал, что найти автовоз за такой
+                    срок нереально, но ваша компания взяла заказ!
+                  </p>
+                  <button class="read-full">Читать полностью</button>
+                </div>
+              </div>
+
+              <a class="reviews-more-btn btn-orange" href="reviews.html">Все отзывы</a>
+            </div>
+          </div>
+        </section>
+
+         <section class="faq-section section">
+          <div class="container">
+            <div class="faq-body">
+              <h6 class="section-title fade-bottom">Популярные вопросы</h6>
+              <div class="faq-items G-flex-column">
+                <div class="faq-item animate-item G-align-start">
+                  <div class="faq-item-info">
+                    <p class="faq-item-title">
+                      Как заказать перевозку автомобиля автовозом?
+                    </p>
+                    <div class="faq-sub-block">
+                      <p>
+                        При перевозке автомобиля автовозом физическому лицу
+                        нужно предоставить следующий пакет документов: Паспорт
+                        гражданина РФ, Свидетельство о регистрации транспортного
+                        средства (СТС), Паспорт транспортного средства (ПТС) или
+                        выписка из ЭПТС, Доверенность (если автомобиль сдаёт
+                        не собственник), Договор на перевозку.
+                      </p>
+                    </div>
+                  </div>
+                  <div class="faq-item-icon G-center">
+                    <i class="icon icon-arrow-down"></i>
+                  </div>
+                </div>
+
+                <div class="faq-item animate-item G-align-start">
+                  <div class="faq-item-info">
+                    <p class="faq-item-title">
+                      Какие документы необходимы для перевозки автомобиля?
+                    </p>
+                    <div class="faq-sub-block">
+                      <p>
+                        При перевозке автомобиля автовозом физическому лицу
+                        нужно предоставить следующий пакет документов: Паспорт
+                        гражданина РФ, Свидетельство о регистрации транспортного
+                        средства (СТС), Паспорт транспортного средства (ПТС) или
+                        выписка из ЭПТС, Доверенность (если автомобиль сдаёт
+                        не собственник), Договор на перевозку.
+                      </p>
+                    </div>
+                  </div>
+                  <div class="faq-item-icon G-center">
+                    <i class="icon icon-arrow-down"></i>
+                  </div>
+                </div>
+
+                <div class="faq-item animate-item G-align-start">
+                  <div class="faq-item-info">
+                    <p class="faq-item-title">
+                      Из чего складывается стоимость перевозки?
+                    </p>
+                    <div class="faq-sub-block">
+                      <p>
+                        При перевозке автомобиля автовозом физическому лицу
+                        нужно предоставить следующий пакет документов: Паспорт
+                        гражданина РФ, Свидетельство о регистрации транспортного
+                        средства (СТС), Паспорт транспортного средства (ПТС) или
+                        выписка из ЭПТС, Доверенность (если автомобиль сдаёт
+                        не собственник), Договор на перевозку.
+                      </p>
+                    </div>
+                  </div>
+                  <div class="faq-item-icon G-center">
+                    <i class="icon icon-arrow-down"></i>
+                  </div>
+                </div>
+
+                <div class="faq-item animate-item G-align-start">
+                  <div class="faq-item-info">
+                    <p class="faq-item-title">
+                      Сколько времени занимает доставка автомобиля?
+                    </p>
+                    <div class="faq-sub-block">
+                      <p>
+                        При перевозке автомобиля автовозом физическому лицу
+                        нужно предоставить следующий пакет документов: Паспорт
+                        гражданина РФ, Свидетельство о регистрации транспортного
+                        средства (СТС), Паспорт транспортного средства (ПТС) или
+                        выписка из ЭПТС, Доверенность (если автомобиль сдаёт
+                        не собственник), Договор на перевозку.
+                      </p>
+                    </div>
+                  </div>
+                  <div class="faq-item-icon G-center">
+                    <i class="icon icon-arrow-down"></i>
+                  </div>
+                </div>
+
+                <div class="faq-item animate-item G-align-start">
+                  <div class="faq-item-info">
+                    <p class="faq-item-title">
+                      Застрахован ли автомобиль во время перевозки?
+                    </p>
+                    <div class="faq-sub-block">
+                      <p>
+                        При перевозке автомобиля автовозом физическому лицу
+                        нужно предоставить следующий пакет документов: Паспорт
+                        гражданина РФ, Свидетельство о регистрации транспортного
+                        средства (СТС), Паспорт транспортного средства (ПТС) или
+                        выписка из ЭПТС, Доверенность (если автомобиль сдаёт
+                        не собственник), Договор на перевозку.
+                      </p>
+                    </div>
+                  </div>
+                  <div class="faq-item-icon G-center">
+                    <i class="icon icon-arrow-down"></i>
+                  </div>
+                </div>
+
+                <div class="faq-item animate-item G-align-start">
+                  <div class="faq-item-info">
+                    <p class="faq-item-title">
+                      Можно ли оставить личные вещи в автомобиле при перевозке?
+                    </p>
+                    <div class="faq-sub-block">
+                      <p>
+                        При перевозке автомобиля автовозом физическому лицу
+                        нужно предоставить следующий пакет документов: Паспорт
+                        гражданина РФ, Свидетельство о регистрации транспортного
+                        средства (СТС), Паспорт транспортного средства (ПТС) или
+                        выписка из ЭПТС, Доверенность (если автомобиль сдаёт
+                        не собственник), Договор на перевозку.
+                      </p>
+                    </div>
+                  </div>
+                  <div class="faq-item-icon G-center">
+                    <i class="icon icon-arrow-down"></i>
+                  </div>
+                </div>
+
+                <div class="faq-item-line--right G-flex">
+                  <img src="assets/images/guaranteesLine1.svg" alt="" />
+                </div>
+
+                <div class="faq-item-line--left G-flex">
+                  <img src="assets/images/guaranteesLine2.svg" alt="" />
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <section class="calculate-cost-section section">
+          <div class="container">
+            <div class="calculate-cost-body G-flex">
+              <div class="calculate-cost-tolls fade-left">
+                <div class="calculate-cost-titles">
+                  <h6 class="section-title">
+                    <strong class="text-wrap"> Рассчитаем стоимость</strong> и
+                    пришлем варианты в Telegram
+                  </h6>
+                </div>
+                <form class="calculate-cost-form">
+                  <div class="calculate-cost-form-tolls G-align-center">
+                    <label>
+                      <input
+                        autocomplete="off"
+                        required
+                        name="name"
+                        type="text"
+                        placeholder="Имя *"
+                      />
+                    </label>
+                    <label>
+                      <input
+                        required
+                        autocomplete="off"
+                        name="phone"
+                        type="text"
+                        placeholder="Телефон *"
+                      />
+                    </label>
+                    <button class="btn-black">Получить варианты</button>
+                  </div>
+
+                  <div
+                    class="s-consultation-checkbox c-checkbox-wrapper G-align-center"
+                  >
+                    <div class="c-checkbox"></div>
+                    <p>
+                      Соглашаюсь на обработку моих персональных данных
+                      в соответствии с
+                      <a href="#">Политикой конфиденциальности</a>
+                    </p>
+                  </div>
+                </form>
+
+                <div class="calculate-cost-bg G-flex">
+                  <img src="assets/images/cCostBg.webp" alt="img" />
+                </div>
+              </div>
+
+              <div class="calculate-cost-contacts fade-right G-flex-column">
+                <a href="tel:88001234567" class="c-cost-contact-phone"
+                  >8 800 123-45-67</a
+                >
+                <div class="c-cost-socials G-align-center">
+                  <a href="#">
+                    <img src="assets/images/telegram.svg" alt="img" />
+                    <p>
+                      Написать <span class="desktop-text-wrap">в Telegram</span>
+                    </p>
+                  </a>
+                  <a href="#">
+                    <img src="assets/images/max.svg" alt="img" />
+                    <p>Написать <span class="desktop-text-wrap">в МАХ</span></p>
+                  </a>
+                </div>
+                <div class="c-cost-contacts-bg G-flex">
+                  <picture>
+                    <source
+                      srcset="assets/images/cCostContactsBgSmallMobile.webp"
+                      media="(max-width: 575px)"
+                    />
+
+                    <source
+                      srcset="assets/images/cCostContactsBgMobile.webp"
+                      media="(max-width: 768px)"
+                    />
+
+                    <img src="assets/images/cCostContactsBg.webp" alt="img" />
+                  </picture>
+                </div>
+              </div>
+
+              <div class="calculate-cost-decor G-flex">
+                <img src="assets/images/guaranteesLine1.svg" alt="img" />
+              </div>
+            </div>
+          </div>
+        </section>
+      </main>
+
+      <div class="modal-wrapper select-city-modal">
+        <div class="select-city-scroll">
+          <div class="select-city-body">
+            <div class="select-city-titles">
+              <p>Выбор города</p>
+              <span
+                >От этого зависит стоимость перевозки автотехники автовозом и
+                негабаритных грузов тралом в нужный регион</span
+              >
+            </div>
+            <div class="select-city-search">
+              <label>
+                <i class="icon icon-search"></i>
+                <input
+                  type="text"
+                  autocomplete="off"
+                  name="search"
+                  placeholder="Название города"
+                />
+              </label>
+            </div>
+
+            <div class="select-city-main-wrapper">
+              <div class="select-city-main G-flex">
+                <div class="select-city-column G-flex-column">
+                  <div class="select-city-item">
+                    <p>А</p>
+                    <ul>
+                      <li>Архангельск</li>
+                      <li>Ангарск</li>
+                      <li>Армавир</li>
+                      <li>Абакан</li>
+                    </ul>
+                  </div>
+
+                  <div class="select-city-item">
+                    <p>Д</p>
+                    <ul>
+                      <li>Дзержинск</li>
+                      <li>Димитровград</li>
+                      <li>Дербент</li>
+                      <li>Домодедово</li>
+                      <li>Долгопрудный</li>
+                    </ul>
+                  </div>
+
+                  <div class="select-city-item">
+                    <p>И</p>
+                    <ul>
+                      <li>Ижевск</li>
+                      <li>Иркутск</li>
+                      <li>Иваново</li>
+                      <li>Ишим</li>
+                      <li>Ишимбай</li>
+                    </ul>
+                  </div>
+
+                  <div class="select-city-item">
+                    <p>Н</p>
+                    <ul>
+                      <li>Набережные Челны</li>
+                      <li>Назрань</li>
+                      <li>Нальчик</li>
+                      <li>Нарьян-Мар</li>
+                      <li>Находка</li>
+                      <li>Невинномысск</li>
+                      <li>Нерюнгри</li>
+                      <li>Нефтекамск</li>
+                      <li>Нефтеюганск</li>
+                      <li>Нижневартовск</li>
+                      <li>Нижнекамск</li>
+                      <li>Нижний Новгород</li>
+                      <li>Нижний Тагил</li>
+                      <li>Новоалтайск</li>
+                      <li>Новокузнецк</li>
+                      <li>Новокуйбышевск</li>
+                      <li>Новомосковск</li>
+                      <li>Новороссийск</li>
+                      <li>Новосибирск</li>
+                      <li>Новочебоксарск</li>
+                      <li>Новочеркасск</li>
+                      <li>Новый Уренгой</li>
+                      <li>Ногинск</li>
+                      <li>Норильск</li>
+                      <li>Ноябрьск</li>
+                    </ul>
+                  </div>
+                </div>
+
+                <div class="select-city-column G-flex-column">
+                  <div class="select-city-item">
+                    <p>Б</p>
+                    <ul>
+                      <li>Барнаул</li>
+                      <li>Брянск</li>
+                      <li>Белгород</li>
+                      <li>Братск</li>
+                      <li>Балашиха</li>
+                    </ul>
+                  </div>
+
+                  <div class="select-city-item">
+                    <p>Е</p>
+                    <ul>
+                      <li>Екатеринбург</li>
+                      <li>Елец</li>
+                      <li>Ессентуки</li>
+                      <li>Ейск</li>
+                      <li>Елабуга</li>
+                    </ul>
+                  </div>
+
+                  <div class="select-city-item">
+                    <p>Й</p>
+                    <ul>
+                      <li>Йошкар-Ола</li>
+                    </ul>
+                  </div>
+
+                  <div class="select-city-item">
+                    <p>К</p>
+                    <ul>
+                      <li>Казань</li>
+                      <li>Красноярск</li>
+                      <li>Краснодар</li>
+                    </ul>
+                  </div>
+                  <div class="select-city-item">
+                    <p>О</p>
+                    <ul>
+                      <li>Обнинск</li>
+                      <li>Одинцово</li>
+                      <li>Озёрск</li>
+                      <li>Октябрьский</li>
+                      <li>Омск</li>
+                      <li>Орёл</li>
+                      <li>Оренбург</li>
+                      <li>Орехово-Зуево</li>
+                      <li>Орск</li>
+                      <li>Оса</li>
+                      <li>Осинники</li>
+                      <li>Осташков</li>
+                      <li>Острогожск</li>
+                      <li>Отрадный</li>
+                    </ul>
+                  </div>
+                </div>
+
+                <div class="select-city-column G-flex-column">
+                  <div class="select-city-item">
+                    <p>В</p>
+                    <ul>
+                      <li>Волгоград</li>
+                      <li>Воронеж</li>
+                      <li>Владивосток</li>
+                      <li>Владимир</li>
+                      <li>Волжский</li>
+                    </ul>
+                  </div>
+
+                  <div class="select-city-item">
+                    <p>Ж</p>
+                    <ul>
+                      <li>Жуковский</li>
+                      <li>Железногорск</li>
+                      <li>Железногорск</li>
+                      <li>Жигулевск</li>
+                    </ul>
+                  </div>
+
+                  <div class="select-city-item">
+                    <p>Л</p>
+                    <ul>
+                      <li>Липецк</li>
+                      <li>Люберцы</li>
+                      <li>Ленинск-Кузнецкий</li>
+                      <li>Лобня</li>
+                      <li>Лысьва</li>
+                    </ul>
+                  </div>
+
+                  <div class="select-city-item">
+                    <p>П</p>
+                    <ul>
+                      <li>Пенза</li>
+                      <li>Пермь</li>
+                      <li>Первоуральск</li>
+                      <li>Петрозаводск</li>
+                      <li>Петропавловск-Камчатский</li>
+                      <li>Плес</li>
+                      <li>Подольск</li>
+                      <li>Прокопьевск</li>
+                      <li>Прохладный</li>
+                      <li>Псков</li>
+                      <li>Пушкино</li>
+                      <li>Пущино</li>
+                      <li>Пятигорск</li>
+                      <li>Павлово</li>
+                      <li>Павловский Посад</li>
+                    </ul>
+                  </div>
+                </div>
+
+                <div class="select-city-column G-flex-column">
+                  <div class="select-city-item">
+                    <p>Г</p>
+                    <ul>
+                      <li>Грозный</li>
+                      <li>Глазов</li>
+                      <li>Гатчина</li>
+                      <li>Губкин</li>
+                      <li>Георгиевск</li>
+                    </ul>
+                  </div>
+
+                  <div class="select-city-item">
+                    <p>З</p>
+                    <ul>
+                      <li>Златоуст</li>
+                      <li>Зеленодольск</li>
+                      <li>Зеленогорск</li>
+                      <li>Заречный</li>
+                    </ul>
+                  </div>
+
+                  <div class="select-city-item">
+                    <p>М</p>
+                    <ul>
+                      <li class="active">Москва</li>
+                      <li>Махачкала</li>
+                      <li>Магнитогорск</li>
+                      <li>Мурманск</li>
+                      <li>Мытищи</li>
+                    </ul>
+                  </div>
+
+                  <div class="select-city-item">
+                    <p>Р</p>
+                    <ul>
+                      <li>Ростов</li>
+                      <li>Рязань</li>
+                    </ul>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <i class="icon icon-close"></i>
+          </div>
+        </div>
+      </div>
+
+      <div class="modal-wrapper request-call-modal">
+        <div class="request-call-body">
+          <div class="request-call-titles">
+            <p>Заказать звонок</p>
+            <span
+              >Мы свяжемся с вами
+              <a class="text-wrap">в течение 15 минут</a></span
+            >
+          </div>
+
+          <div class="request-call-tools G-flex-column">
+            <div class="c-input-wrapper">
+              <label class="input-label">
+                <input
+                  required
+                  type="text"
+                  autocomplete="off"
+                  name="phone"
+                  placeholder="Телефон *"
+                />
+              </label>
+            </div>
+            <button class="btn-orange">Заказать</button>
+
+            <div class="c-checkbox-wrapper G-align-center">
+              <div class="c-checkbox"></div>
+              <p>
+                Соглашаюсь на обработку моих персональных данных в соответствии
+                с
+                <a href="#">Политикой конфиденциальности</a>
+              </p>
+            </div>
+          </div>
+          <i class="icon icon-close"></i>
+        </div>
+      </div>
+
+      <div class="modal-wrapper submit-request-modal">
+        <div class="request-call-body">
+          <div class="request-call-titles">
+            <p>Оставить заявку</p>
+          </div>
+
+          <div class="request-call-tools G-flex-column">
+            <div class="c-input-wrapper">
+              <label class="input-label">
+                <input
+                  required
+                  type="text"
+                  autocomplete="off"
+                  name="name"
+                  placeholder="Имя *"
+                />
+              </label>
+            </div>
+
+            <div class="c-input-wrapper">
+              <label class="input-label">
+                <input
+                  required
+                  type="text"
+                  autocomplete="off"
+                  name="phone"
+                  placeholder="Телефон *"
+                />
+              </label>
+            </div>
+
+            <div class="h-direction-transportation">
+              <p class="h-direction-title">
+                Направление перевозки <span>автомобиля</span>:
+              </p>
+
+              <div class="submit-request-inputs G-align-center">
+                <div class="c-input-wrapper">
+                  <label class="input-label">
+                    <input
+                      required
+                      type="text"
+                      autocomplete="off"
+                      name="name"
+                      placeholder="Откуда *"
+                    />
+                  </label>
+                </div>
+
+                <div class="c-input-wrapper">
+                  <label class="input-label">
+                    <input
+                      required
+                      type="text"
+                      autocomplete="off"
+                      name="phone"
+                      placeholder="Куда *"
+                    />
+                  </label>
+                </div>
+              </div>
+            </div>
+
+            <button class="btn-orange">Отправить</button>
+
+            <div class="c-checkbox-wrapper G-align-center">
+              <div class="c-checkbox"></div>
+              <p>
+                Соглашаюсь на обработку моих персональных данных в соответствии
+                с
+                <a href="#">Политикой конфиденциальности</a>
+              </p>
+            </div>
+          </div>
+          <i class="icon icon-close"></i>
+        </div>
+      </div>
+
+      <footer class="section fade-bottom">
+        <div class="footer-main">
+          <div class="container">
+            <div class="footer-body G-align-center">
+              <div class="footer-logo-box">
+                <div>
+                  <a class="footer-logo" href="index.html">
+                    <img src="assets/images/footerLogo.svg" alt="" />
+                  </a>
+                  <p>
+                    С 2003 года работаем на рынке комплексных автомобильных
+                    перевозок в России и СНГ
+                  </p>
+                </div>
+                <div class="footer-socials G-align-center">
+                  <a href="#">
+                    <i class="icon icon-telegram"></i>
+                  </a>
+                  <a href="#">
+                    <i class="icon icon-max"></i>
+                  </a>
+                  <a href="#">
+                    <i class="icon icon-vk"></i>
+                  </a>
+                </div>
+              </div>
+
+              <nav class="footer-nav">
+                <ul>
+                  <li>
+                    <a href="#">Направления</a>
+                  </li>
+                  <li>
+                    <a href="routes.html">О компании</a>
+                  </li>
+                  <li>
+                    <a href="#">Цены</a>
+                  </li>
+                  <li>
+                    <a href="faq.html">Часто задаваемые вопросы</a>
+                  </li>
+                  <li>
+                    <a href="reviews.html">Отзывы</a>
+                  </li>
+                </ul>
+              </nav>
+
+              <nav class="footer-nav">
+                <ul>
+                  <li>
+                    <a href="contacts.html">Контакты</a>
+                  </li>
+                  <li>
+                    <a href="#">Страхование</a>
+                  </li>
+                  <li>
+                    <a href="#">Хранение авто</a>
+                  </li>
+                  <li>
+                    <a href="#">Услуги автовоза</a>
+                  </li>
+                  <li>
+                    <a href="#">Документы</a>
+                  </li>
+                </ul>
+              </nav>
+
+              <div class="footer-addresses G-flex-column">
+                <a
+                  href="mailto:info@tk-ivlogistic.ru"
+                  class="footer-email G-align-center"
+                >
+                  <div class="footer-email-icon G-center">
+                    <i class="icon icon-mail"></i>
+                  </div>
+                  <p>info@tk-ivlogistic.ru</p>
+                </a>
+                <div class="footer-adress G-align-center">
+                  <div class="footer-adress-icon G-center">
+                    <i class="icon icon-adress"></i>
+                  </div>
+                  <p>350059, г. Краснодар ул. Восточный обход, д. 14/1</p>
+                </div>
+
+                <div
+                  class="your-city-wrapper js-modal-open js-city-select-open G-align-center"
+                  data-modal="select-city-modal"
+                >
+                  <div class="your-city-icon G-center">
+                    <i class="icon icon-location"></i>
+                  </div>
+                  <div class="your-city-titles">
+                    <p class="your-city-title">Ваш город</p>
+
+                    <div class="your-city-tolls G-align-center">
+                      <p>Москва</p>
+                      <i class="icon icon-arrow-down"></i>
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <div class="footer-contacts-items G-flex-column">
+                <a
+                  href="tel:88001234567"
+                  class="footer-contact-item G-align-center"
+                >
+                  <div class="footer-contact-icon G-center">
+                    <i class="icon icon-phone"></i>
+                  </div>
+                  <p>8 800 123-45-67</p>
+                </a>
+
+                <a
+                  href="tel:79001234567"
+                  class="footer-contact-item G-align-center"
+                >
+                  <div class="footer-contact-icon G-center">
+                    <i class="icon icon-phone"></i>
+                  </div>
+                  <p>+7 900 123-45-67</p>
+                </a>
+
+                <button
+                  data-modal="request-call-modal"
+                  class="footer-request-call btn-orange js-modal-open"
+                >
+                  Заказать звонок
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="footer-policy">
+          <div class="container">
+            <div class="footer-policy-body G-align-center">
+              <div class="footer-policy-info">
+                <p>© 2026 ТК Ивонин. Все права защищены.</p>
+                <p>
+                  Информация размещенная на сайте носит информационный характер
+                  и не являются публичной офертой.
+                </p>
+              </div>
+              <a class="footer-policy-link" href="#"
+                >Политика конфиденциальности</a
+              >
+            </div>
+          </div>
+        </div>
+      </footer>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/flatpickr"></script>
+    <script src="https://cdn.jsdelivr.net/npm/flatpickr/dist/l10n/ru.js"></script>
+
+    <script
+      defer
+      src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"
+    ></script>
+    <script src="https://code.jquery.com/jquery-2.2.4.min.js"></script>
+    <script
+      src="https://cdnjs.cloudflare.com/ajax/libs/jquery.event.move/1.3.6/jquery.event.move.min.js"
+      defer
+    ></script>
+    <script src="https://cdn.jsdelivr.net/npm/masonry-layout@4/dist/masonry.pkgd.min.js"></script>
+    <script defer src="assets/js/swiper.js"></script>
+    <script defer src="assets/js/index.js"></script>
+  </body>
+</html>
